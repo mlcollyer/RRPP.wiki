@@ -1,3 +1,4 @@
+(from Collyer and Adams. 2018. RRPP: An R package for fitting linear models to high dimensional data using residual randomization. MEE. submitted)
 
 # APPENDIX S2
 
